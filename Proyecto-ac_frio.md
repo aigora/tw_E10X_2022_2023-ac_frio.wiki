@@ -1,5 +1,4 @@
-# Introducción
-El programa permite realizar distintos estudios y análisis estadísticos, previamente seleccionados en un menú, a partir de unos datos de generación de energía eléctrica en España en los años 2021 y 2022. 
+# Inicio
+El programa realizado, consiste en, mediante la toma de datos de la generación de energía eléctrica en España, poder realizar un análisis estadístico de los datos, mostrar datos deseados por el usuario, tomando todas estas opciones a través de un menú .
 # Objetivos
-Entre los principales objetivos, que se tenían en u inicio con el programa, se encontraban los de ser capaces de poder leer los datos procedentes del fichero de generación de energía en España, para despues con ellos, obtener datos estadísticos, mostrar datos dependiendo de unos requisitos, o buscar algun dato en específico. Todo ello, con el uso de funciones y ficheros para poder leer los datos y posteriormente guardarlos.   
-
+Los objetivos principales eran crear un código capaz de poder leer el fichero con los datos de las energías renovables y con ello, poder después, realizar los distintos cálculos estadísticos, además de mostrar valores por pantalla o guardar datos. Todo ello además tenía que ser realizado con un código en el que se utilizasen ficheros para leer y escribir, también vectores estructuras y además debía de contener un menú para poder decidir que acciones realizar.
