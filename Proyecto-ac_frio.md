@@ -7,7 +7,7 @@ Los objetivos principales son crear un código capaz de poder leer el fichero co
 # ¿Cómo funciona el programa?
 La función principal la lleva a cabo la main, debido a que es la unión de las funciones y órgano que hace que todo funcione correctamente. Además, se inicializan la principales variables, punteros y tipos de datos.
 Una vez compilado y ejecutado el programa se inicia con el menú principal con 3 opciones:
-//menu principal imagen.
+![](https://github.com/aigora/tw_E10X_2022_2023-ac_frio/blob/master/imagenes%20para%20la%20wiki/menu%20principal.png)
 - **salir**: se finaliza el programa.
 - **Cargar fichero de datos**: se comprueba el archivo, se modifica, se lee y se guardan los datos en vectores de estructuras para después acceder al segundo menú y poder realizar las distintas operaciones que el usuario desee.
 - **Información sobre el programa**: se da la información, a partir de un menú secundario, sobre cuales son y que hacen las funcionalidades del programa (información sobre las opciones diversos cálculos, búsqueda de datos y mostrar datos).
