@@ -13,7 +13,7 @@ Una vez compilado y ejecutado el programa se inicia con el menú principal con 3
 - **Información sobre el programa**: se da la información, a partir de un menú secundario, sobre cuales son y que hacen las funcionalidades del programa (información sobre las opciones diversos cálculos, búsqueda de datos y mostrar datos).
 
 En el caso de haber seleccionado **Cargar fichero de datos**, el programa modifica el archivo, lee y guarda los datos, y te lleva a un segundo menú en el que te dan las opciones de:
-// imagen menu final
+![](https://github.com/aigora/tw_E10X_2022_2023-ac_frio/blob/master/imagenes%20para%20la%20wiki/menu%20secundario.png)
 - **Diversos cálculos**: se da la opción de elegir sobre que tipo de energía quieres realizar los cálculos a partir de los datos extraídos y te muestra el total producido, la media anual y mensual producida, el máximo y el mínimo en los 2 años de datos recogidos.
 - **Carga resultados**: se muestran por pantalla todos los valores para cada tipo de generación de energía eléctrica.
 - **Búsqueda de datos**: mediante la introducción de un mes y un año, y luego la elección del tipo de energía, se muestra el dato específico que el usuario solicito.
