@@ -16,4 +16,15 @@ En el caso de haber seleccionado **Cargar fichero de datos**, y despues de leer 
 - **Busqueda de reultados**: mediante la introducción de un mes y un año, se muestran los datos específicos que desea el usuario.
 - **salir**: vuelves al menu inicial.
 
+# Funciones
+Entre las funciones que se utilizan en este programa, se encuentran:
+
+1. Función `void menu_principal(int *opcion)` que lo que hace es desde u principio, imprimir todas las posibilidades que te da el **menu principal**, para poder elegir que se desea hacer.
+
+2. La función `void informacion(int *info)`, esta colocada después del menu, ya que es una de las opciones a tomar, esta función te muestra información sobre las distintas opciones que tiene el programa.
+
+3. Función `void menu_secundario(int *seleccion, datos valores[])`, se utiliza para poder seleccionar entre los ditintos cálculos estádisticos y de muestra de datos a partir del fichero "generacion_por_tecnologias_21_22.csv". Esta función se basa en un **switch-case**, para poder elegir entre las distintas opciones.
+
+4. 
+
  
