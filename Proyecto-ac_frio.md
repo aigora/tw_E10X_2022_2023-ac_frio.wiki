@@ -57,4 +57,7 @@ Después de realizar los cálculos, te imprime los resultados para la variable e
 
 7. la función `void busqueda_resultados(datos valores[], int n)`, nos ayuda a buscar un dato dependiendo del mes y del año introducido por el usuario, dandonos la opcion de conocer los datos de una variable en el periódo de tiempo introduciodo.
 
+#Ficheros
+En este programa, se ha hecho uso del fichero "generacion_por_tecnologias_21_22.csv",(Comma Separated Value) en el cual venian los datos de los ditintas variables, un total de 17 fuentes de energía ademas de fechas por meses de los años 2021 y 2022.
+
  
