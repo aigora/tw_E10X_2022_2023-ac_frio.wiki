@@ -25,6 +25,36 @@ Entre las funciones que se utilizan en este programa, se encuentran:
 
 3. Función `void menu_secundario(int *seleccion, datos valores[])`, se utiliza para poder seleccionar entre los ditintos cálculos estádisticos y de muestra de datos a partir del fichero "generacion_por_tecnologias_21_22.csv". Esta función se basa en un **switch-case**, para poder elegir entre las distintas opciones.
 
-4. 
+4. Función `int apertura_lectura_guardardatos(datos valores[], int n)`, nos ayuda a poder leer el fichero, en el origen en modo lectura, y en destino en modo escritura, carácter por carácter hasta llegar al EOF y asi poder modificar las comas, por puntos y de esa manera luego poder utilizarlo.
+
+5. Función `void diversos_calculos(datos valores[], int n)`, con los datos del fichero y mediante bucles for, nos permite calcular las distintas variables que necesitamos, por ejemplo para el caso de hidraulica(es el mismo proceso en el resto de casos):
+double sumatorio_hidraulica = 0, max_hidraulica= valores[0].Hidraulica, min_hidraulica= valores[0].Hidraulica;
+```
+    for(i = 0; i < n; i++)
+    {
+        sumatorio_hidraulica += valores[i].Hidraulica;
+    }
+
+    for(i = 0; i < n; i++)
+    {
+        if(max_hidraulica < valores[i].Hidraulica)
+        {
+            max_hidraulica = valores[i].Hidraulica;
+        }
+    }
+
+    for(i = 0; i < n; i++)
+    {
+        if(min_hidraulica > valores[i].Hidraulica)
+        {
+            min_hidraulica = valores[i].Hidraulica;
+        }
+    }
+```
+Después de realizar los cálculos, te imprime los resultados para la variable elegida.
+
+6.Otra de las opcones que te daba el menu era cargar resultados, eso lo hacemos mediante la función ´void cargar_resultados(datos valores[], int n)´ mediante la utilizacion de bucles for, se muestran todos los resultados.
+
+7. la función ´void busqueda_resultados(datos valores[], int n)´, nos ayuda a buscar un dato dependiendo del mes y del año introducido por el usuario, dandonos la opcion de conocer los datos de una variable en el periódo de tiempo introduciodo.
 
  
