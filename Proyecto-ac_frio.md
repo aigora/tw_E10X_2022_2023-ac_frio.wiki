@@ -53,8 +53,8 @@ double sumatorio_hidraulica = 0, max_hidraulica= valores[0].Hidraulica, min_hidr
 ```
 Después de realizar los cálculos, te imprime los resultados para la variable elegida.
 
-6.Otra de las opcones que te daba el menu era cargar resultados, eso lo hacemos mediante la función ´void cargar_resultados(datos valores[], int n)´ mediante la utilizacion de bucles for, se muestran todos los resultados.
+6.Otra de las opcones que te daba el menu era cargar resultados, eso lo hacemos mediante la función `void cargar_resultados(datos valores[], int n)` mediante la utilizacion de bucles for, se muestran todos los resultados.
 
-7. la función ´void busqueda_resultados(datos valores[], int n)´, nos ayuda a buscar un dato dependiendo del mes y del año introducido por el usuario, dandonos la opcion de conocer los datos de una variable en el periódo de tiempo introduciodo.
+7. la función `void busqueda_resultados(datos valores[], int n)`, nos ayuda a buscar un dato dependiendo del mes y del año introducido por el usuario, dandonos la opcion de conocer los datos de una variable en el periódo de tiempo introduciodo.
 
  
