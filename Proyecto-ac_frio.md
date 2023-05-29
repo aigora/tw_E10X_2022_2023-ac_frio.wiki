@@ -5,7 +5,7 @@ El programa realizado, consiste en, mediante la toma de numerosos datos de un ar
 Los objetivos principales son crear un código capaz de poder leer el fichero con los datos de las todas las diferentes energías producidas en España, guardarlos, y con ellos, poder después realizar los distintos cálculos estadísticos, mostrar valores por pantalla y buscar datos. Todo ello realizado con un código que permita la utilización de ficheros que contengan las diferentes funciones para leer, escribir, realizar los cálculos, etc. También con el uso de vectores de estructuras para facilitar la recopilación y uso de los datos y, además, contener menús para poder decidir que acciones realizar.
 
 # ¿Cómo funciona el programa?
-La función principal la lleva a cabo la main, debido a que es la unión de las funciones y órgano que hace que todo funcione correctamente. Además, se inicializan la principales variables, punteros y tipos de datos.
+Esta dividido en tres archivos de código. La función principal la lleva a cabo la main (**base de datos.c**), debido a que es la unión de las funciones y órgano que hace que todo funcione correctamente. Además, se inicializan la principales variables, punteros y tipos de datos. La segunda es la **libreria de funciones.c**, donde reside el código de las funciones. Y la ultima es la **libreria de funciones.h**, donde se aloja las cabeceras de las funcones.
 Una vez compilado y ejecutado el programa se inicia con el menú principal con 3 opciones:
 ![](https://github.com/aigora/tw_E10X_2022_2023-ac_frio/blob/master/imagenes%20para%20la%20wiki/menu%20principal.png)
 - **salir**: se finaliza el programa.
@@ -88,12 +88,12 @@ Después de realizar los cálculos, solicita al usuario que elija sobre que tipo
 En este programa, se ha hecho uso del fichero "generacion_por_tecnologias_21_22.csv" (Comma Separated Value), en el cual vienen los datos de las distintas variables, un total de 17 fuentes de energía además de fechas por meses de los años 2021 y 2022.
 
 # Librerías
-- #include <stdio.h>: Proporciona el núcleo de las capacidades de entrada/salida del lenguaje C  .
-- #include <string.h>: Para manipulación de cadenas de caracteres.
-- #include <locale.h>: Para que permite ubicar la hora e idioma de la región.
-- #include "libreria de funciones.h": Librera personal creada específicamente para la utilización de las funciones descritas debido a que aloja la cabeceras de estas.
+- `#include <stdio.h>`: Proporciona el núcleo de las capacidades de entrada/salida del lenguaje C  .
+- `#include <string.h>`: Para manipulación de cadenas de caracteres.
+- `#include <locale.h>`: Para que permite ubicar la hora e idioma de la región.
+- `#include "libreria de funciones.h"`: Librera personal creada específicamente para la utilización de las funciones descritas debido a que aloja la cabeceras de estas.
 
 
 # Funcionalidades implementadas
-- system("cls"): Es un tipo de funcionalidad utilizada para borrar la pantalla.
-- setlocale (LC_CTYPE,"spanish"): Para poder utilizar la letra ñ y poner acentos.
+- `system("cls")`: Es un tipo de funcionalidad utilizada para borrar la pantalla.
+- `setlocale (LC_CTYPE,"spanish")`: Para poder utilizar la letra ñ y poner acentos.
